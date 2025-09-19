@@ -1,0 +1,8 @@
+autogen-agentchat
+autogen-core
+openai
+autogen-ext
+asyncio
+dotenv
+tiktoken
+streamlit
